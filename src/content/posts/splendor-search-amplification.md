@@ -1,7 +1,7 @@
 ---
 title: "PUCT探索による勝率の押し上げ効果を定量的に検証した"
 date: "2026-08-16T23:59:59Z"
-isPublished: true
+isPublished: false
 lang: ja
 tags: ["splendor", "machine-learning", "search"]
 ---

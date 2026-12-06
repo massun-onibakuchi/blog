@@ -1,7 +1,7 @@
 ---
 title: "探索評価値をvalue targetに反映させて学習したら、G11で+10.9pt勝ち越した"
 date: "2026-10-02T14:30:00+09:00"
-isPublished: true
+isPublished: false
 lang: ja
 tags: ["splendor", "machine-learning", "self-play"]
 ---

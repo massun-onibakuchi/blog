@@ -1,7 +1,7 @@
 ---
 title: "Policyを広げるよりdriftを抑えるほうが強かった"
 date: "2026-11-03T16:00:00+09:00"
-isPublished: true
+isPublished: false
 lang: ja
 tags: ["splendor", "reinforcement-learning", "ppo"]
 ---

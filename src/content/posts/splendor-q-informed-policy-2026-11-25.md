@@ -1,7 +1,7 @@
 ---
 title: "探索の訪問回数ではなく、手の価値を学ぶ"
 date: "2026-11-25T08:00:00+09:00"
-isPublished: true
+isPublished: false
 lang: ja
 tags: ["splendor", "machine-learning", "mcts"]
 ---

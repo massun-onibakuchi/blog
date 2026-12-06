@@ -1,7 +1,7 @@
 ---
 title: "探索を使わないPPO自己対局でモデル強化に成功した"
 date: "2026-10-29T12:00:00+09:00"
-isPublished: true
+isPublished: false
 lang: ja
 tags: ["splendor", "reinforcement-learning", "ppo"]
 ---
