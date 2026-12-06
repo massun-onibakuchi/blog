@@ -1,11 +1,19 @@
 [
   {
+    "id": "sml-public",
+    "name": "sml-public",
+    "description": "Splendor AI: information-set search over chance and hidden cards, self-play and PPO training, and a play board that runs locally or in the browser via WebAssembly.",
+    "url": "https://github.com/massun-onibakuchi/sml-public",
+    "year": 2026,
+    "order": 0
+  },
+  {
     "id": "grim-reaper",
     "name": "grim-reaper",
     "description": "EVM on-chain liquidation bot written in Huff, optimized hard for gas.",
     "url": "https://github.com/massun-onibakuchi/grim-reaper",
     "year": 2022,
-    "order": 0
+    "order": 1
   },
   {
     "id": "sol-challenge",
@@ -13,7 +21,7 @@
     "description": "Smart contract challenges built around security bugs.",
     "url": "https://github.com/massun-onibakuchi/sol-challenge",
     "year": 2022,
-    "order": 1
+    "order": 2
   },
   {
     "id": "the-merge-option",
@@ -21,7 +29,7 @@
     "description": "Derivative for betting on whether the Ethereum Merge lands before a given block.",
     "url": "https://github.com/massun-onibakuchi/the-merge-option",
     "year": 2022,
-    "order": 2
+    "order": 3
   },
   {
     "id": "smart-contracts-vulns-hacking",
@@ -29,7 +37,7 @@
     "description": "Reproductions of DeFi hack incidents and a collection of security issues.",
     "url": "https://github.com/massun-onibakuchi/smart-contracts-vulns-hacking",
     "year": 2022,
-    "order": 3
+    "order": 4
   },
   {
     "id": "best-yield-yearn-strategy",
@@ -37,6 +45,6 @@
     "description": "Yearn StrategyIdleV2.",
     "url": "https://github.com/Idle-Finance/best-yield-yearn-strategy",
     "year": 2022,
-    "order": 4
+    "order": 5
   }
 ]
