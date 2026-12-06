@@ -1,7 +1,7 @@
 ---
 title: "U v8自己対局ループの飽和調査：第43世代でL-s0比74.9%、第47世代のリグレッションで停止"
 date: "2026-10-13T21:00:00+09:00"
-isPublished: true
+isPublished: false
 lang: ja
 tags: ["splendor", "machine-learning", "self-play"]
 ---

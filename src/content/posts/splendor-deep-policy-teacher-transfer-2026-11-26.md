@@ -1,7 +1,7 @@
 ---
 title: "深く探索した方策を、モデルはどこまで学べるのか"
 date: "2026-11-26T08:26:00+09:00"
-isPublished: true
+isPublished: false
 lang: ja
 tags: ["splendor", "machine-learning", "search"]
 ---
