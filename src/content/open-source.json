@@ -2,7 +2,7 @@
   {
     "id": "sml-public",
     "name": "sml-public",
-    "description": "Splendor AI with search and self-play training, plus a play board that runs locally or in the browser, with inference on the player's device.",
+    "description": "Splendor AI: information-set search over chance and hidden cards, self-play and PPO training, and a play board that runs locally or in the browser via WebAssembly.",
     "url": "https://github.com/massun-onibakuchi/sml-public",
     "year": 2026,
     "order": 0
