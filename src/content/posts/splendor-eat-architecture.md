@@ -1,7 +1,7 @@
 ---
 title: "SplendorのEATモデルの構造"
 date: "2026-12-11T21:00:00+09:00"
-isPublished: false
+isPublished: true
 lang: ja
 tags: ["splendor", "machine-learning", "architecture"]
 ---
