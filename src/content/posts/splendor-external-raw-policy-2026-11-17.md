@@ -6,7 +6,9 @@ lang: ja
 tags: ["splendor", "machine-learning", "evaluation"]
 ---
 
-自己対局で育てたモデル同士を比べても、同じ系譜の中での強弱しか分からない。系譜の外の相手と打たせたら、どう勝ち、どう負けるのか。cestpasphotoがブラウザ版で公開している2人用の学習済みネットワークを相手に選び、手元のpolicyモデルB-s1-128と対戦させた。
+自己対局で育てたモデル同士を比べても、同じ系譜の中での強弱しか分からない。系譜の外の相手と打たせたら、どう勝ち、どう負けるのか。
+
+相手には[cestpasphoto/alpha-zero-general](https://github.com/cestpasphoto/alpha-zero-general)の学習済みモデルを選んだ。AlphaZeroをCPU向けに高速化した実装で、SplendorやAzulなど複数のボードゲームのAIを学習させている。学習済みモデルは[ブラウザ版](https://github.com/cestpasphoto/cestpasphoto.github.io)として公開されており、ブラウザ上で対戦できる。今回はそのブラウザ版に載っている2人用Splendorのネットワークを、手元のpolicyモデルB-s1-128と対戦させた。
 
 相手の学習用エンジンはルールが少し違い、トークンの単独返却やパスが許され、条件を満たした貴族はすべてもらえる。そこで対局はこちらのルールで行い、相手には81個のpolicy slotに正確に対応する合法手だけを選ばせた。相手から見えない予約カードは、観測と矛盾しない候補を8通り引いてpolicyを平均した。相手の探索は外しており、元の対戦環境の再現ではない。主条件では双方ともraw policyで、探索せずに最大確率の手を選ぶ。
 
