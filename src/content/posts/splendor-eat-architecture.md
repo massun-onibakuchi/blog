@@ -6,13 +6,17 @@ lang: ja
 tags: ["splendor", "machine-learning", "architecture"]
 ---
 
-[8月に書いたEntity Transformer](/posts/splendor-model-architecture)から、モデルの形はかなり変わった。いまのEATは幅256、6層、約647万パラメータのTransformerだ。盤面をEntityの集合として扱い、合法手を1行ずつ採点してpolicyとWDLを出す骨格は同じで、変わったのは入力で計算して渡すものとモデルに任せるものの線引きである。
+[8月に書いたEntity Transformer](/posts/splendor-model-architecture)から、モデルの形はかなり変わった。いまのEATは幅256、6層、約647万パラメータのTransformerだ。盤面をEntityの集合として扱い、合法手を1行ずつ採点する骨格は同じで、変わったのは入力で渡すものとモデルに任せるものの線引きだ。
 
 ## 入力にはゲームの事実だけを入れる
 
-8月の版は、手番プレイヤーのボーナスを引いた不足コストや、手を指した直後の盤面（afterstate）を入力に入れていた。いまはどちらも入れない。カードのコストと各席のボーナスの関係は、ほかのEntity同士の関係と同じくself-attentionで組み立てさせる。候補行は効果の種類と正味のトークン移動だけの9次元で、対象カードと貴族はreference indexでEntityから取り出す。派生量は、効果が確認できたときだけ足す方針にした。
+8月の版が入力に入れていた不足コストや、手を指した直後の盤面（afterstate）は、いまは入れない。カードのコストと各席のボーナスの関係はself-attentionで組み立てさせる。候補行は効果の種類と正味のトークン移動だけの9次元で、対象カードと貴族はreference indexでEntityから取り出す。
 
-Entityは種類を問わず1つの2層MLPで埋め込む。山札と相手の伏せた予約札はまとめて見えない札として扱い、90枚の共通テーブルをtierごとのqueryでattention poolingして、tier summary行に足す。伏せ札フラグの重みは0から始め、隠れ情報を読まない状態から学習が始まるようにした。
+Entityは種類を問わず1つの2層MLPで埋め込む。山札と相手の伏せた予約札は見えない札として扱い、90枚の共通テーブルをtierごとのqueryでattention poolingして、tier summary行に足す。
+
+## 本体はgated SwiGLU Transformer
+
+本体は幅256、8 head、6層のpre-LN Transformerで、positional embeddingは持たない。feed-forwardはSwiGLU（$W_2(\mathrm{SiLU}(W_g x)\odot W_v x)$、中間幅640）にした。attentionの出力には入力から作ったsigmoidのgateを要素ごとに掛け、読んだ内容をどれだけ残すかを行ごとに決めさせる。
 
 ![EATの構造。Entityを共通MLPで埋め込み、6層のTransformerを通した後、候補手はstateにcross-attentionして採点され、WDLはvalue queryの読み出しと候補手のpoolingから出る。](/assets/images/posts/splendor-eat-architecture.svg)
 
@@ -24,7 +28,7 @@ Entityは種類を問わず1つの2層MLPで埋め込む。山札と相手の伏
 
 WDLは、学習されたquery 1本でstateを読んだ結果に、候補手をpoolingしたベクトルを連結して出す。poolingの重みはvalue専用の4 headで、policy scorerの中間層をstop-gradientで受け取って計算する。valueの勾配はpolicyの採点部分に届かない。
 
-以前はpolicyの確率をそのまま重みにしていた。幅128の版でvalue専用の重みを試したところ、policyが事前確率1%未満の手に置く重みは1.5%だったのに対し、valueのheadは12〜29%をそこに置いた。valueはpolicyが無視する手も読み、改善は終盤と、探索で最善手が大きく動いた局面に集中していた。
+policyの確率を重みにしていた幅128の版でvalue専用の重みを試したところ、事前確率1%未満の手にpolicyは1.5%しか重みを置かないが、valueのheadは12〜29%を置いた。valueはpolicyが無視する手も読んでいる。
 
 ---
 
