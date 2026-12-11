@@ -1,5 +1,5 @@
 ---
-title: "Splendorの盤面をEntityの集合として読むPV network"
+title: "ボードゲーム「Splendor」のAIを開発する"
 date: "2026-08-13T22:00:00+07:00"
 isPublished: false
 lang: ja
