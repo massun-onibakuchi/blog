@@ -1,6 +1,6 @@
 ---
 title: "ボードゲーム「Splendor」のAIを開発する"
-date: "2026-08-13T22:00:00+07:00"
+date: "2026-08-13T09:00:00Z"
 isPublished: true
 lang: ja
 tags: ["splendor", "machine-learning", "architecture"]
