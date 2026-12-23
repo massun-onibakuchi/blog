@@ -1,11 +1,12 @@
 {
-  "version": 1,
   "skills": {
     "yomiyasu": {
+      "commit": "d0cb703cbca12320bbd800bd7a3ec3fd35a03288",
+      "computedHash": "8338b4d0aba21388872aeac0a32a01652b8910fafb9c52d78579a076e160221e",
+      "skillPath": "skills/yomiyasu/SKILL.md",
       "source": "nanaism/yomiyasu",
-      "sourceType": "github",
-      "skillPath": "SKILL.md",
-      "computedHash": "030428b1065553d7110e16e73dd0310919dee39649c06228e4c498d7c6209003"
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
