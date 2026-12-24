@@ -1196,6 +1196,12 @@ L 64.7575 23.925469
 L 310.376314 197.797891 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
+   <g id="patch_20">
+    <path d="M 310.376314 197.797891 L 310.376314 23.925469" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 64.7575 23.925469 L 310.376314 23.925469" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
    <g id="text_13">
     <!-- (a) Action mix -->
     <g transform="translate(64.7575 17.925469) scale(0.108 -0.108)">
@@ -3221,6 +3227,12 @@ L 352.698423 23.925469
     <path d="M 352.698423 197.797891 
 L 566.28 197.797891 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 566.28 197.797891 L 566.28 23.925469" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 352.698423 23.925469 L 566.28 23.925469" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_27">
     <!-- 15-point target -->
