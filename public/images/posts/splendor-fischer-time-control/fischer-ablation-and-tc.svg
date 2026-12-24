@@ -3530,6 +3530,12 @@ L 114.28 27.16
 L 356.592727 217.95 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
+   <g id="patch_8">
+    <path d="M 356.592727 217.95 L 356.592727 27.16" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 114.28 27.16 L 356.592727 27.16" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
    <g id="LineCollection_1">
     <path d="M 150.065025 209.277727 
 L 225.954561 209.277727 
@@ -5705,6 +5711,12 @@ L 478.472727 27.16
     <path d="M 478.472727 217.95 
 L 680.4 217.95 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 680.4 217.95 L 680.4 27.16" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 478.472727 27.16 L 680.4 27.16" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="LineCollection_6">
     <path d="M 537.456746 209.277727 
