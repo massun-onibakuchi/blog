@@ -1,5 +1,5 @@
 ---
-title: "3人戦・4人戦Splendorへの拡張と着順学習・オラクル"
+title: "3人戦・4人戦Splendorへの拡張と着順学習・オラクル情報を使った学習"
 date: "2026-12-19T21:00:00+09:00"
 isPublished: true
 lang: ja
