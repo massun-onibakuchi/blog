@@ -15,5 +15,5 @@ tags: ["splendor", "machine-learning", "search"]
 
 ![4人戦Web対局画面（Lapis 4P）。4席の盤面とともに、候補手の訪問数や期待順位の推移を表示している。](/images/posts/splendor-3p-4p-table/lapis-4p-web-play.png)
 
-![図1. 3・4人戦における探索到達と改善の推移。(a) PUCT-128自己対局で探索が自席の次の手番へ届く割合。(b) 4人戦における各介入と世代間のBGA着順点差（95%信頼区間）。](/images/posts/splendor-3p-4p-table/table-reach-and-vrpo.svg)
+![図1. 3・4人戦における探索到達とVRPO-v2の性能比較。(a) PUCT-128自己対局で探索が自席の次の手番へ届く割合。(b) 4人戦におけるVRPO-v2の従来モデルに対するBGA着順点差（95%信頼区間）。](/images/posts/splendor-3p-4p-table/table-reach-and-vrpo.svg)
 
